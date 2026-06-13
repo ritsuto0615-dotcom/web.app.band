@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ホーム</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="box">
+
+<h1>ホーム</h1>
+
+<p>ようこそ {{ name }}</p>
+
+<a href="/post">反省を書く</a>
+<a href="/list?mode=all">一覧</a>
+
+</div>
+
+<div class="bottom-nav">
+    <a href="/home">🏠</a>
+    <a href="/post">📝</a>
+    <a href="/list?mode=all">📋</a>
+    <a href="/logout">🚪</a>
+</div>
+
+</body>
+</html>

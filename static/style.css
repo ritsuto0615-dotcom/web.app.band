@@ -1,0 +1,79 @@
+body {
+    font-family: sans-serif;
+    background: #e9eff5;
+    margin: 0;
+    padding-bottom: 70px;
+}
+
+.box {
+    width: 95%;
+    max-width: 500px;
+    margin: 10px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* 入力 */
+input, textarea, select {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* ボタン */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* 投稿カード */
+.card {
+    background: #f1f1f1;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 12px;
+    word-wrap: break-word;
+}
+
+.my {
+    background: #c8f7c5;
+}
+
+/* リンク */
+a {
+    display: inline-block;
+    margin: 5px 5px 5px 0;
+    padding: 10px 12px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* 下ナビ */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #ddd;
+}
+
+.bottom-nav a {
+    font-size: 22px;
+    text-decoration: none;
+}

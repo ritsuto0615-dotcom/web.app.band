@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一覧</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="box">
+
+<h1>反省一覧（{{ mode }}）</h1>
+
+<a href="/list?mode=all">全体</a>
+<a href="/list?mode=part">パート</a>
+<a href="/list?mode=personal">個人</a>
+
+<hr>
+
+{% for p in posts %}
+<div class="card {% if p[0]==session['name'] %}my{% endif %}">
+    <b>{{ p[0] }}（{{ p[1] }}）</b>
+    <small>{{ p[3] }}</small>
+    <p>{{ p[2] }}</p>
+</div>
+{% endfor %}
+
+</div>
+
+<div class="bottom-nav">
+    <a href="/home">🏠</a>
+    <a href="/post">📝</a>
+    <a href="/list?mode=all">📋</a>
+    <a href="/logout">🚪</a>
+</div>
+
+</body>
+</html>
